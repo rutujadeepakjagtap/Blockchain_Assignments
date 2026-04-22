@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleStorage DApp</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.10.0/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>SimpleStorage Interface</h1>
+        
+        <div class="card">
+            <button id="connectWallet">Connect MetaMask</button>
+            <p id="accountArea">Account: Not Connected</p>
+            <p id="networkArea">Network: -</p>
+        </div>
+
+        <div class="card">
+            <h3>Read Contract</h3>
+            <div class="info-group">
+                <span>Stored Value:</span>
+                <strong id="displayValue">-</strong>
+            </div>
+            <div class="info-group">
+                <span>Stored Message:</span>
+                <strong id="displayMessage">-</strong>
+            </div>
+            <button id="refreshData">Refresh Data</button>
+        </div>
+
+        <div class="card">
+            <h3>Update Contract</h3>
+            <div class="input-group">
+                <input type="number" id="newValue" placeholder="New Number Value">
+                <button id="updateValue">Update Value</button>
+            </div>
+            <div class="input-group">
+                <input type="text" id="newMessage" placeholder="New Text Message">
+                <button id="updateMessage">Update Message</button>
+            </div>
+        </div>
+
+        <div id="statusArea" class="status"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
