@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Blockchain Lab Assignments
 
 This repository contains five assignments for the Blockchain Lab, demonstrating skills in Smart Contract development, Testnet deployment, Frontend integration, IPFS, and DAO governance.
@@ -64,3 +65,6 @@ npx hardhat run assignment-2/deploy.js --network amoy
 
 ---
 *Created with focus on clarity, minimalism, and modularity.*
+=======
+# Blockchain_Assignments
+>>>>>>> 16c00d6140dd88e832091bcb681f051c6ca78bf2
